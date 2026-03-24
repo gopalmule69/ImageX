@@ -1,0 +1,228 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+    height: 100vh;
+}
+
+.searchBox {
+    height: 40vh;
+    width: 100%;
+    background-image: url(/Images/bg\ for\ web.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.black {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.453);
+}
+
+.index {
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    margin: 1rem;
+    width: 100%;
+    text-align: center;
+}
+
+.index h1 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem
+}
+
+.index p {
+    font-size: 1rem;
+    text-align: center;
+    margin-bottom: 1rem
+}
+
+.searchDiv {
+    width: 50%;
+    background-color: white;
+    height: 2.8rem;
+    border-radius: 20px;
+    overflow: hidden;
+    padding: 5px;
+    display: flex;
+    position: relative;
+
+}
+
+.searchDiv #searchInput {
+    width: 100%;
+    height: 100%;
+    border: none;
+    outline: none;
+    padding: 5px 20px;
+    font-size: 1rem;
+
+}
+
+.searchDiv .searchBtn {
+    position: absolute;
+    right: 10px;
+    top: 5px;
+    width: 5rem;
+    font-size: 1rem;
+    padding: 8px 15px;
+    border-radius: 30px;
+    border: none;
+    outline: none;
+    background-color: tomato;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all linear 0.5px;
+}
+
+.searchDiv .searchBtn:active {
+    scale: calc(0.9);
+}
+
+.imageUl {
+    columns: 5 340px;
+    max-width: 95%;
+    margin-top: 1rem;
+}
+
+.liItem {
+    list-style: none;
+    overflow: hidden;
+    margin-bottom: 10px;
+    position: relative;
+    cursor: pointer;
+
+}
+
+.liItem .photo {
+    width: 100%;
+    transition: all linear 0.3s;
+}
+
+.imageGallery {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 20px;
+    padding-bottom: 40px;
+}
+
+.liItem .photo:hover {
+    scale: calc(110%);
+
+}
+
+.liItem .userDeatil {
+    position: absolute;
+    bottom: -100px;
+    width: 100%;
+    height: 20%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px;
+    background: linear-gradient(to top, black, transparent);
+    color: white;
+    transition: all 0.3;
+}
+
+.liItem:hover .userDeatil {
+    bottom: 0;
+}
+
+.userDeatil .user {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    justify-content: center;
+}
+
+.download img {
+    padding: 10px;
+    background-color: rgb(3, 177, 186);
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.download img:hover {
+    background-color: rgba(3, 177, 186, 0.511);
+}
+
+.loading {
+    background-color: rgb(150, 1, 150);
+    border: none;
+    padding: 10px 20px;
+    font-size: 1rem;
+    font-weight: bold;
+    color: white;
+    border-radius: 10px;
+    transition: all linear 0.3s;
+    cursor: pointer;
+    display: none;
+}
+
+.loading:active {
+    scale: calc(0.9);
+}
+
+
+@media (max-width: 600px) {
+
+    .searchBox {
+        height: 50vh;
+    }
+
+    .index {
+        width: 100%;
+        margin: 10px;
+    }
+
+    .index h1 {
+        font-size: 1.5rem;
+    }
+
+    .index p {
+        font-size: 0.8rem;
+    }
+
+    .searchDiv {
+        width: 90%;
+        height: 2.5rem;
+    }
+
+    .searchDiv .searchBtn {
+        width: 4rem;
+        font-size: 0.8rem;
+        padding: 6px 10px;
+    }
+
+    .imageUl {
+        columns: 2 150px;
+    }
+
+    .liItem .userDeatil {
+        height: 30%;
+        padding: 5px;
+    }
+
+    .download img {
+        padding: 6px;
+    }
+}
